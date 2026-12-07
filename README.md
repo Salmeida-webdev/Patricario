@@ -8,7 +8,8 @@ Plataforma demonstrativa de aprendizagem corporativa. Reúne uma landing page, p
 - `worker/index.js`: API no Cloudflare Workers.
 - `migrations/`: criação do esquema D1 e dados fictícios iniciais.
 - `netlify/edge-functions/security-headers.js`: nonce por resposta HTML e política CSP.
-- `netlify.toml`: build, proxy da API, rotas da SPA e cabeçalhos.
+- `netlify.toml`: configuração do build.
+- `public/_redirects` e `public/_headers`: proxy da API, rotas da SPA, CSP e cabeçalhos no deploy estático.
 - `wrangler.toml`: vínculo do Worker com o banco D1 do projeto.
 
 ## Rodar localmente
@@ -27,7 +28,7 @@ O segredo de sessão `DEMO_JWT_SECRET` deve permanecer como segredo do Worker e 
 
 ## Netlify
 
-O projeto publica o diretório `dist` com `npm run build`. O endereço `/api/*` é encaminhado ao Worker Cloudflare, e o restante das rotas usa o fallback da aplicação de página única. A função de borda cria um nonce para os scripts da página e envia CSP com `strict-dynamic`, sem permitir scripts inline sem nonce.
+O projeto publica o diretório `dist` com `npm run build`. O arquivo `public/_redirects` encaminha `/api/*` ao Worker Cloudflare e aplica o fallback da aplicação de página única. `public/_headers` define a CSP e os cabeçalhos de segurança na publicação estática. Em builds conectados ao Git, a função de borda também cria um nonce por resposta HTML e envia CSP com `strict-dynamic`.
 
 O site de produção deste projeto é `https://patricario.netlify.app`.
 
