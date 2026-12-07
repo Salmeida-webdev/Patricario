@@ -1,0 +1,17 @@
+name = "praticario-api"
+main = "worker/index.js"
+compatibility_date = "2026-12-07"
+workers_dev = true
+account_id = "86bca2cae7c99dd80c3ed8900ef9127f"
+
+[vars]
+ALLOWED_ORIGINS = "https://praticario-lms.boundlessanchovy32.chatgpt.site,https://patricario.netlify.app,http://localhost:5173,http://127.0.0.1:5173"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "praticario-prod"
+database_id = "5f1db088-f0cd-4058-843f-29654d432dd9"
+migrations_dir = "migrations"
+
+[observability]
+enabled = true

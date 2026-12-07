@@ -1,0 +1,49 @@
+/* Keep small dashboard labels readable while preserving the compact card layout. */
+.eyebrow{font-size:11px}
+.button{font-size:14px}
+.button-small{font-size:12px}
+.text-button{font-size:13px}
+.nav-item{font-size:13px}
+.breadcrumb{font-size:12px}
+.topbar-date{font-size:11px}
+.demo-ribbon{font-size:11px}
+.status-pill{font-size:11px}
+.stat-head{font-size:12px}
+.stat-note{font-size:11px}
+.track-kicker,.track-meta,.track-progress-line>span,.track-overview-foot,.track-card-bottom .status-pill{font-size:11px}
+.track-description{font-size:12px}
+.deadline-row small,.deadline-row>b,.encouragement-card p{font-size:11px}
+.ring-legend p,.mini-legend,.ring-foot,.member-name small,.member-progress>span,.member-mini-status,.attention-row small,.attention-date{font-size:11px}
+.team-summary-head,.team-summary-foot,.shortcut-card small,.shortcut-card strong,.attention-card>p,.attention-card>div{font-size:11px}
+.learning-summary,.catalog-count span,.catalog-card-content>p,.catalog-card-meta,.person-card-foot,.team-card p,.team-card>div{font-size:11px}
+.admin-form>label,.form-field-row>label{font-size:12px}
+.admin-form input,.admin-form select,.admin-form textarea,.report-filters select{font-size:13px}
+.course-pick-list legend,.course-pick strong,.course-pick small,.assignment-rule-note,.form-intro p{font-size:11px}
+.report-data-note,.report-filters select,.report-card-foot,.report-progress>div,.report-person small{font-size:11px}
+.alert-copy p,.drawer-alert p,.alert-copy small,.drawer-alert small{font-size:11px}
+.empty-state p,.error-state p,.inline-notice{font-size:12px}
+.lesson-nav-item{font-size:11px}
+.lesson-nav-item small,.lesson-duration,.quiz-attempts,.course-side-note{font-size:10px}
+.lesson-copy{font-size:14px}
+.material-download small,.video-tag,.image-credit{font-size:10px}
+.quiz-intro,.quiz-option,.quiz-result p{font-size:12px}
+.quiz-result>div>small{font-size:11px}
+.certificate-card-body>p,.certificate-card-body>div,.certificate-preview-actions>span{font-size:11px}
+.login-intro{font-size:15px}
+.role-select button{font-size:12px}
+.field-label,.selected-profile span:not(.avatar),.demo-note,.login-tenant{font-size:12px}
+.workspace-chip strong,.sidebar-help strong,.profile-meta strong{font-size:12px}
+.workspace-chip small,.sidebar-help small,.profile-meta span{font-size:11px}
+.topbar-bell,.icon-button{min-width:36px;min-height:36px}
+@media(max-width:760px){
+  .heading-actions .button{font-size:13px}
+  .track-card-bottom .status-pill,.track-card-bottom .button{font-size:10px}
+  .role-select button{font-size:11px}
+  .report-card-foot,.filter-pills button{font-size:10px}
+}
+@media(max-width:430px){
+  .track-card-bottom .status-pill,.track-card-bottom .button{font-size:9px}
+  .stat-head{font-size:11px}
+  .stat-note{font-size:10px}
+  .filter-pills button{font-size:9px}
+}

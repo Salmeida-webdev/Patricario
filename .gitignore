@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+.netlify
+.wrangler
+.sites-runtime
+.vinext
+coverage
+.openai
